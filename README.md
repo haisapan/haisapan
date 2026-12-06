@@ -1,8 +1,9 @@
 # Haisa Pan
 
-**Senior AI Automation & Full-Stack Engineer** · Production LLM Workflows, RAG with Verified Citations, MCP Servers & ERP Integrations
+**Senior AI Automation & Full-Stack Engineer** · Founder / Principal Engineer at [YOITAO (`@yoitao-ai`)](https://github.com/yoitao-ai)
+Production LLM Workflows, RAG with Verified Citations, MCP Servers & ERP Integrations
 
-`UTC+8 (Remote Worldwide)` · [Website](https://yoitao.com/) · [Contact](https://yoitao.com/contact/)
+`UTC+8 (Remote Worldwide)` · [Website](https://yoitao.com/) · [Contact](https://yoitao.com/contact/) · [Open-Source Org (`@yoitao-ai`)](https://github.com/yoitao-ai)
 
 ---
 
@@ -15,7 +16,15 @@ I design and ship production business systems where **LLMs handle unstructured u
 - **Frontend & Mobile**: React, Next.js, React Native (Expo)
 - **Business Integrations**: Microsoft Dynamics 365 Business Central, WhatsApp, Email / PDF extraction, E-commerce Marketplaces & ERP APIs
 
-> **Note on private repositories**: Most of my recent commercial work lives in private client repositories under NDA. Selected production case studies, public sandboxes, and walkthroughs are linked below.
+> **Note on private repositories**: Most of my recent commercial work lives in private client repositories under NDA. Selected production case studies, public sandboxes, and walkthroughs are linked below; public open-source building blocks are maintained under [@yoitao-ai](https://github.com/yoitao-ai).
+
+---
+
+### Open-Source Building Blocks
+
+| Repository | Stack | Summary |
+|---|---|---|
+| [**yoitao-ai/approval-gated-actions**](https://github.com/yoitao-ai/approval-gated-actions) | `TypeScript` `PostgreSQL` `MCP` | Zero-runtime-dependency approval gate, idempotency guard, read-back verifier, token-scoped MCP tool guard, and append-only audit trail for LLM agent write actions. |
 
 ---
 
