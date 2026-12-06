@@ -15,7 +15,7 @@ I design and ship production business systems where **LLMs handle unstructured u
 - **Frontend & Mobile**: React, Next.js, React Native (Expo)
 - **Business Integrations**: Microsoft Dynamics 365 Business Central, WhatsApp, Email / PDF extraction, E-commerce Marketplaces & ERP APIs
 
-> **Note on private repositories**: Most of my recent commercial work lives in private client repositories under NDA. Below are selected production deliveries, public sandboxes, and walkthroughs. Sanitized open-source building blocks and reference implementations are being extracted and published here.
+> **Note on private repositories**: Most of my recent commercial work lives in private client repositories under NDA. Selected production case studies, public sandboxes, and walkthroughs are linked below.
 
 ---
 
@@ -37,14 +37,14 @@ I design and ship production business systems where **LLMs handle unstructured u
 | Project | Scope & Stack | Summary | Public Links |
 |---|---|---|---|
 | **RAG Document Q&A with Verified Source Citations** | Built & deployed in my own AI workbench · `React` `Node.js` `PostgreSQL` | Multi-knowledge-base Q&A supporting 7 file formats (`txt`, `md`, `html`, `docx`, `pdf`, `xlsx`, `csv`), document versioning and immediate withdrawal, scoped fast/deep Q&A, word-for-word citation checking linked to exact source passages, unsourced-claim detection, conversation traces, RBAC, usage budgets, and append-only audit logs. | [Overview](https://yoitao.com/solutions/knowledge-agent/) · [Showcase](https://app.yoitao.com/#/showcase) |
-| **Human-Approved Write Actions with Read-Back Verification** | Built & deployed in my own AI workbench · `React` `Node.js` `PostgreSQL` | Deterministic approval-gated workflow for high-risk business writes: before/after diff preview, human approval inbox, post-write read-back verification, and idempotent submission so retries never write twice. | [Showcase](https://app.yoitao.com/#/showcase) |
+| **Human-Approved Write Actions with Read-Back Verification** | Built & deployed in my own AI workbench · `React` `Node.js` `PostgreSQL` | Deterministic approval-gated workflow for high-risk business writes: before/after diff preview, human approval inbox, post-write read-back verification, and idempotency designed so resubmitting the same data does not write twice. | [Showcase](https://app.yoitao.com/#/showcase) |
 | **Recipe Data Extraction from Excel with Cross-Model Checks** | Python CLI pipeline · Pilot batch of 11 files · `Python` `LLM` | Extracts legacy spreadsheets independently with two models, verifies values against source rows by code, routes disagreements to a third model for re-read, and holds unresolved items for human review. Pilot batch completed in 57.1s (~$0.59 at API list prices), backed by 15 offline decision-logic tests and injected-error tests. | [Sample Run Replay](https://recipe-extraction.pages.dev/) |
 
 ---
 
 ### Engineering Principles
 
-1. **Deterministic code for math, rules, and writes; LLMs for unstructured input** — financial totals, tax rules, permissions, and state transitions are always enforced by code.
+1. **Deterministic code for math, rules, and writes; LLMs for unstructured input** — financial totals, tax rules, permissions, and state transitions are enforced by code.
 2. **Approval gates, idempotency, and read-back checks** — external write operations show diffs first, avoid duplicate execution on retries, and verify the resulting state.
 3. **Source-grounded AI outputs** — citations and extracted figures are programmatically checked against source documents rather than trusted blindly.
 4. **End-to-end auditability** — tool-call traces, append-only audit logs, and clear separation between AI proposals and human decisions.
