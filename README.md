@@ -20,7 +20,7 @@ I design and ship production business systems where **LLMs handle unstructured u
 - **Frontend & Mobile**: React, Next.js, React Native (Expo)
 - **Business Integrations**: Microsoft Dynamics 365 Business Central, WhatsApp, Email / PDF extraction, E-commerce Marketplaces & ERP APIs
 
-> **Note on private repositories**: Most of my recent commercial work lives in private client repositories under NDA. Public open-source building blocks are maintained under [@yoitao-ai](https://github.com/yoitao-ai), starting with [`yoitao-ai/approval-gated-actions`](https://github.com/yoitao-ai/approval-gated-actions).
+> **Note on private repositories**: Most of my recent commercial work lives in private client repositories under NDA. Clean-room open-source building blocks and reference systems are maintained under [@yoitao-ai](https://github.com/yoitao-ai): [`approval-gated-actions`](https://github.com/yoitao-ai/approval-gated-actions), [`cited-rag-verifier`](https://github.com/yoitao-ai/cited-rag-verifier), [`cross-model-extractor`](https://github.com/yoitao-ai/cross-model-extractor), [`ocr-task-service`](https://github.com/yoitao-ai/ocr-task-service), and [`routeboard`](https://github.com/yoitao-ai/routeboard).
 
 ---
 
@@ -52,7 +52,7 @@ I design and ship production business systems where **LLMs handle unstructured u
 #### Cited RAG Document Q&A *(in-house workbench)*
 - **Scope & Stack**: Built & deployed in my own AI workbench · `React` `Node.js` `PostgreSQL`
 - **Highlights**: Multi-knowledge-base Q&A supporting 7 file formats (`txt`, `md`, `html`, `docx`, `pdf`, `xlsx`, `csv`), document versioning and immediate withdrawal, scoped fast/deep Q&A, word-for-word citation checking linked to exact source passages, unsourced-claim detection, conversation traces, RBAC, usage budgets, and append-only audit logs.
-- **Public Links**: [English Walkthrough](https://yoitao.com/live/knowledge-agent/) · [Overview](https://yoitao.com/solutions/knowledge-agent/)
+- **Public Links**: [English Walkthrough](https://yoitao.com/live/knowledge-agent/) · [Overview](https://yoitao.com/solutions/knowledge-agent/) · [Open-Source Verifier (`yoitao-ai/cited-rag-verifier`)](https://github.com/yoitao-ai/cited-rag-verifier)
 
 #### Human-Approved Write Actions with Read-Back Verification *(in-house workbench)*
 - **Scope & Stack**: Built & deployed in my own AI workbench · `React` `Node.js` `PostgreSQL`
@@ -62,7 +62,7 @@ I design and ship production business systems where **LLMs handle unstructured u
 #### Recipe Data Extraction from Excel with Cross-Model Checks *(pilot pipeline)*
 - **Scope & Stack**: Python CLI pipeline · Pilot batch of 11 files · `Python` `LLM`
 - **Highlights**: Extracts legacy spreadsheets independently with two models, verifies values against source rows by code, routes disagreements to a third model for re-read, and holds unresolved items for human review. Pilot batch completed in 57.1s (~$0.59 at API list prices), backed by 15 offline decision-logic tests and injected-error tests.
-- **Public Links**: [Sample Run Replay](https://recipe-extraction.pages.dev/)
+- **Public Links**: [Sample Run Replay](https://recipe-extraction.pages.dev/) · [Open-Source Extractor (`yoitao-ai/cross-model-extractor`)](https://github.com/yoitao-ai/cross-model-extractor)
 
 ---
 
