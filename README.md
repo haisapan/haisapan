@@ -28,7 +28,7 @@ I design and ship production business systems where **LLMs handle unstructured u
 
 #### WhatsApp & Email Order Automation for Dynamics 365 Business Central
 - **Role & Stack**: Sole developer · `Node.js` `NestJS` `React` `Dynamics 365 Business Central`
-- **Delivery**: Production order intake for a Singapore food wholesaler from WhatsApp group chats and email/PDF purchase orders into Business Central, with claim-before-process idempotency, health alerts, and chat confirmation. Typically handles **~10,000 WhatsApp orders/month** (production operational estimate) with a **95%+ automation rate**.
+- **Delivery**: Production order intake for a Singapore food wholesaler into Business Central — handling WhatsApp group-chat orders alongside email/PDF purchase orders (which create RFQs in Business Central first and convert to sales orders after the wholesaler confirms them in BC), with claim-before-process idempotency, health alerts, and chat confirmation. Typically handles **~10,000 WhatsApp orders/month** (production operational estimate) with a **95%+ automation rate**.
 - **Public Links**: [Interactive Sandbox](https://orders.yoitao.com/) *(sample data, no real ERP connected)* · [Walkthrough](https://orders.yoitao.com/replay/) · [Case Study](https://yoitao.com/cases/whatsapp-order-agent/)
 
 #### AI Finance Platform: Multi-Tenant SaaS, Invoice AI & MCP Connector
@@ -49,7 +49,7 @@ I design and ship production business systems where **LLMs handle unstructured u
 
 ### In-House AI Workbench & Technical Pilots
 
-#### RAG Document Q&A with Verified Source Citations *(in-house workbench)*
+#### Cited RAG Document Q&A *(in-house workbench)*
 - **Scope & Stack**: Built & deployed in my own AI workbench · `React` `Node.js` `PostgreSQL`
 - **Highlights**: Multi-knowledge-base Q&A supporting 7 file formats (`txt`, `md`, `html`, `docx`, `pdf`, `xlsx`, `csv`), document versioning and immediate withdrawal, scoped fast/deep Q&A, word-for-word citation checking linked to exact source passages, unsourced-claim detection, conversation traces, RBAC, usage budgets, and append-only audit logs.
 - **Public Links**: [English Walkthrough](https://yoitao.com/live/knowledge-agent/) · [Overview](https://yoitao.com/solutions/knowledge-agent/)
